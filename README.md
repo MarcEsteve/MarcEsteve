@@ -9,7 +9,7 @@ Des de [PR0J3CT](https://pr0j3ct.com/) treballo en desenvolupament web, formaci�
 ## 🚀 En què treballo
 
 - Desenvolupament d'aplicacions i llocs web full-stack.
-- Formació tècnica en programació, desenvolupament web, Java i Python.
+- Formació tècnica en programació, desenvolupament web, PHP, Java i Python.
 - Creació de projectes, cursos i materials pràctics per a estudiants.
 - Automatització de tasques repetitives i integració d'eines d'IA.
 - Desenvolupament, evolució i manteniment de projectes WordPress i e-commerce.
